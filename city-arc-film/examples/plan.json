@@ -1,0 +1,14 @@
+{
+  "city":"江苏·泰州",
+  "fps":30,
+  "duration":6,
+  "music":{"palette":"river","seed":3212,"root":62,"motif":[0,7,12,14,12,7,4,2]},
+  "shots":[
+    {"name":"凤城河","src":"plates/01.png","apex":0.53,"fx":"water","visual":"远岸灯火形成浅弧","action":"仅河面亮斑流动","source":"演示分镜，制作时核实出处"},
+    {"name":"茶盏","src":"plates/02.png","apex":0.49,"fx":"steam"},
+    {"name":"凤城河夜色","src":"plates/01.png","apex":0.53,"fx":"water"}
+  ],
+  "cuts":[0,60,100,180],
+  "copy":[[0,60,"晨光漫过凤城河"],[60,100,"落进早茶的碗里"]],
+  "end":[[100,180,"江苏·泰州"]]
+}
