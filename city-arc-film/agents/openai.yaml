@@ -1,0 +1,4 @@
+interface:
+  display_name: "一弧见城"
+  short_description: "输入城市，从文化选题、配乐与分镜制作到城市短片和横竖封面"
+  default_prompt: "用 $city-arc-film 为江苏扬州制作一支城市宣传短片，完成配乐、成片与横竖封面。"
